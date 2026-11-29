@@ -45,11 +45,28 @@ Aquí se muestra el prototipo de la unidad de monitoreo:
 ## Autor
 **Alejandro Rebolledo**
 
-## Licencia
-Este proyecto está licenciado bajo la **Licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0)**.
-Puedes ver el texto completo de la licencia en el archivo [LICENSE](LICENSE).
 
-## Descargo de Responsabilidad (Disclaimer)
-ESTE SOFTWARE Y LA DOCUMENTACIÓN ESTÁN PROPORCIONADOS "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O IMPLÍCITA, INCLUYENDO PERO NO LIMITADO A LAS GARANTÍAS DE COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR Y NO INFRACCIÓN. EN NINGÚN CASO EL AUTOR O LOS TITULARES DE LOS DERECHOS DE AUTOR SERÁN RESPONSABLES DE NINGUNA RECLAMACIÓN, DAÑOS U OTRA RESPONSABILIDAD, YA SEA EN UNA ACCIÓN DE CONTRATO, AGRAVIO O DE OTRO TIPO, QUE SURJA DE, FUERA DE O EN CONEXIÓN CON EL SOFTWARE O EL USO U OTROS TRATOS EN EL SOFTWARE.
+## Licenciamiento propuesto — en revisión
 
-EL USO DE ESTE SISTEMA DE MONITOREO ES BAJO SU PROPIO RIESGO. EL AUTOR NO SE HACE RESPONSABLE POR DAÑOS EN EL HARDWARE, PÉRDIDA DE DATOS O CUALQUIER OTRO PERJUICIO OCASIONADO POR EL USO DE ESTE FIRMWARE.
+El esquema descrito en
+[`LICENCIAMIENTO_PROPUESTO.md`](LICENCIAMIENTO_PROPUESTO.md) es una **propuesta
+en revisión**. Todavía no constituye una política institucional aprobada ni una
+concesión definitiva de licencia. Debe ser validado por las unidades jurídica
+y de transferencia tecnológica de la Universidad del Desarrollo antes de su
+adopción.
+
+El archivo [`LICENSE`](LICENSE) existente (CC BY 4.0) no se modifica y sigue
+vigente mientras la revisión no concluya.
+
+Mientras esa revisión no termine, no debe asumirse que los logos, marcas,
+código, documentación o datos de este repositorio pueden reutilizarse bajo las
+licencias propuestas.
+
+**Aviso de uso:** los diseños, prototipos, software y firmware de este proyecto
+se proporcionan tal como están y sin garantía, conforme a la licencia
+aplicable. Su publicación no constituye certificación de seguridad,
+rendimiento ni idoneidad para un uso particular. Quien fabrique, modifique,
+integre u opere estos materiales fuera de una actividad expresamente
+supervisada por C+/UDD debe realizar su propia evaluación técnica, de
+seguridad y regulatoria. Este aviso no agrega restricciones a los derechos
+concedidos por la licencia abierta.
